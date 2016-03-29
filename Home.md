@@ -3,29 +3,67 @@ Welcome to the iOS-Human-Interface-Guidelines wiki!
 
 *全文一共分为六个部分
 - 1. UI Design Basics
-  - 1.1 Designing for iOS
-  - 1.2 iOS App Anatomy
-  - 1.3 Adaptivity and Layout
-  - 1.4 Starting and Stopping
-  - 1.5 Navigation
-  - 1.6 Modal Contexts
-  - 1.7 Interactivity and Feedback
-  - 1.8 Animation
-  - 1.9 Branding
+  - 1.1  Designing for iOS
+  - 1.2  iOS App Anatomy
+  - 1.3  Adaptivity and Layout
+  - 1.4  Starting and Stopping
+  - 1.5  Navigation
+  - 1.6  Modal Contexts
+  - 1.7  Interactivity and Feedback
+  - 1.8  Animation
+  - 1.9  Branding
   - 1.10 Color and Typography
   - 1.11 Icons and Graphics
   - 1.12 Terminology and Wording
   - 1.13 Integrating with iOS
 - 2. Design Strategies
+  - 2.1  Design Strategies
+  - 2.2  From Concept to Product
+  - 2.3  Case Study: From Desktop to iOS
 - 3. iOS Technology
+  - 3.1  3D Touch
+  - 3.2  Live Photos
+  - 3.3  Wallet
+  - 3.4  Apple Pay
+  - 3.5  Research Apps
+  - 3.6  App Extensions
+  - 3.7  HomeKit
+  - 3.8  Multitasking
+  - 3.9  Notifications
+  - 3.10 Social Media
+  - 3.11 iCloud
+  - 3.12 HealthKit
+  - 3.13 In-App Purchase
+  - 3.14 Game Center
+  - 3.15 iAd Rich Media Ads
+  - 3.16 AirPrint
+  - 3.17 Accessing User Data
+  - 3.18 Quick Look
+  - 3.19 Sound
+  - 3.20 VoiceOver
+  - 3.21 Routing
+  - 3.22 Edit Menu
+  - 3.23 Undo and Redo
+  - 3.24 Keyboards and Input Views
 - 4. UI Elements
+  - 4.1  Bars
+  - 4.2 Content Views
+  - 4.3 Controls
+  - 4.4 Temporary Views
 - 5. Icon and Image Design
+  - 5.1 Icon and Image Sizes
+  - 5.2 App Icon
+  - 5.3 Launch Files
+  - 5.4 Template Icons
+  - 5.5 Web Clip Icons
+  - 5.6 Creating Resizable Images 
 - 6. Revision History
+  - 6.1 Document Revision History
 
-***
-# Designing for iOS
-## iOS embodies the following themes:
 
-###  Deference. The UI helps people understand and interact with the content, but never competes with it.
-###  Clarity. Text is legible at every size, icons are precise and lucid, adornments are subtle and appropriate, and a sharpened focus on functionality motivates the design.
-###  Depth. Visual layers and realistic motion impart vitality and heighten people’s delight and understanding.
+> #  1.1 Designing for iOS
+> ## iOS embodies the following themes:
+
+> ###  Deference. The UI helps people understand and interact with the content, but never competes with it.
+> ###  Clarity. Text is legible at every size, icons are precise and lucid, adornments are subtle and appropriate, and a sharpened focus on functionality motivates the design.
+> ###  Depth. Visual layers and realistic motion impart vitality and heighten people’s delight and understanding.
