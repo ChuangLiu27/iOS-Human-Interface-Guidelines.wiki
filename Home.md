@@ -2,7 +2,7 @@ Welcome to the iOS-Human-Interface-Guidelines wiki!
 * 我的翻译方式是先贴一段原文，通常是一段或者一小章，然后接着是翻译的内容 
 
 全文一共分为六个部分
-- 1. UI Design Basics
+- 1. UI Design Basics(用户界面设计基础)
   - 1.1  Designing for iOS
   - 1.2  iOS App Anatomy
   - 1.3  Adaptivity and Layout
@@ -16,11 +16,11 @@ Welcome to the iOS-Human-Interface-Guidelines wiki!
   - 1.11 Icons and Graphics
   - 1.12 Terminology and Wording
   - 1.13 Integrating with iOS
-- 2. Design Strategies
+- 2. Design Strategies（设计策略）
   - 2.1  Design Strategies
   - 2.2  From Concept to Product
   - 2.3  Case Study: From Desktop to iOS
-- 3. iOS Technology
+- 3. iOS Technology（iOS技术）
   - 3.1  3D Touch
   - 3.2  Live Photos
   - 3.3  Wallet
@@ -45,19 +45,19 @@ Welcome to the iOS-Human-Interface-Guidelines wiki!
   - 3.22 Edit Menu
   - 3.23 Undo and Redo
   - 3.24 Keyboards and Input Views
-- 4. UI Elements
+- 4. UI Elements（用户界面元素）
   - 4.1  Bars
   - 4.2 Content Views
   - 4.3 Controls
   - 4.4 Temporary Views
-- 5. Icon and Image Design
+- 5. Icon and Image Design（图标和图像设计）
   - 5.1 Icon and Image Sizes
   - 5.2 App Icon
   - 5.3 Launch Files
   - 5.4 Template Icons
   - 5.5 Web Clip Icons
   - 5.6 Creating Resizable Images 
-- 6. Revision History
+- 6. Revision History（文档修订历史）
   - 6.1 Document Revision History
 
 
@@ -67,3 +67,7 @@ Welcome to the iOS-Human-Interface-Guidelines wiki!
 > - **Deference.** The UI helps people understand and interact with the content, but never competes with it.
 > - **Clarity.** Text is legible at every size, icons are precise and lucid, adornments are subtle and appropriate, and a sharpened focus on functionality motivates the design.
 > - **Depth.** Visual layers and realistic motion impart vitality and heighten people’s delight and understanding.
+
+！[photo 1](https://developer.apple.com/library/ios/documentation/UserExperience/Conceptual/MobileHIG/Art/weather_app_7_2x.png "photo 1")
+# 1.1为iOS而设计
+## iOS体现了以下主旨
