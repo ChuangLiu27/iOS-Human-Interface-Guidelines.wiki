@@ -68,6 +68,6 @@ Welcome to the iOS-Human-Interface-Guidelines wiki!
 > - **Clarity.** Text is legible at every size, icons are precise and lucid, adornments are subtle and appropriate, and a sharpened focus on functionality motivates the design.
 > - **Depth.** Visual layers and realistic motion impart vitality and heighten people’s delight and understanding.
 
-！[photo 1](https://developer.apple.com/library/ios/documentation/UserExperience/Conceptual/MobileHIG/Art/weather_app_7_2x.png "photo 1")
+![photo 1](https://developer.apple.com/library/ios/documentation/UserExperience/Conceptual/MobileHIG/Art/weather_app_7_2x.png)
 # 1.1为iOS而设计
 ## iOS体现了以下主旨
