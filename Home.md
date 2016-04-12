@@ -90,3 +90,19 @@ Welcome to the iOS-Human-Interface-Guidelines wiki!
 - 3、最后，确保你所设计的UI可以适应各类的设备和模式，让用户能在尽可能多的平台上使用你的APP。
 
 践行以上步骤时，时刻准备着挑战先例、质疑假设，并且让内容和功能来驱动每一次设计的决定。（*译者按：先例和假设在这里的意思都是陈旧的，文中用意是鼓励设计人员突破成规*）
+> ##Defer to Content
+
+> Although a crisp, beautiful UI and fluid motion are highlights of the iOS experience, the user’s content is at its heart.
+
+> Here are some ways to make sure that your designs elevate functionality and defer to the user’s content.
+> ![photo2](https://developer.apple.com/library/ios/documentation/UserExperience/Conceptual/MobileHIG/Art/weather_focus_2x.png)
+
+> Take advantage of the whole screen. Weather is a great example of this approach: The beautiful, full-screen depiction of a location’s current weather instantly conveys the most important information, with room to spare for hourly data.（配上图）
+
+> ![photo3](https://developer.apple.com/library/ios/documentation/UserExperience/Conceptual/MobileHIG/Art/restrain_visual_indicators_2x.png)
+
+> Reconsider visual indicators of physicality and realism. Bezels, gradients, and drop shadows sometimes lead to heavier UI elements that can overpower or compete with the content. Instead, focus on the content and let the UI play a supporting role.（配上图）
+
+> ![photo4](https://developer.apple.com/library/ios/documentation/UserExperience/Conceptual/MobileHIG/Art/embrace_translucency_2x.png)
+
+> Let translucent UI elements hint at the content behind them. Translucent elements—such as Control Center—provide context, help users see that more content is available, and can signal transience. In iOS, a translucent element blurs only the content directly behind it—giving the impression of looking through rice paper—it doesn’t blur the rest of the screen.（配上图）
