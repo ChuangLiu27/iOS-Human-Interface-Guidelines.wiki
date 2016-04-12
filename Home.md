@@ -76,4 +76,4 @@ Welcome to the iOS-Human-Interface-Guidelines wiki!
 
 - **依从（Deference）.** 用户界面帮助人们理解和交互内容，而非与内容冲突 。
 - **清晰（Clarity）.** 每种字号下都易读的文本，准确易懂的图标，巧妙恰当的装饰，以及积极关注功能而驱动的设计。
-- **纵深（Depth）.**  
+- **纵深（Depth）.**  视觉上的分层和逼真的动作使iOS更有活力，同时加深了用户的愉悦感和理解程度。n
