@@ -70,10 +70,18 @@ Welcome to the iOS-Human-Interface-Guidelines wiki!
 
 > ![photo 1](https://developer.apple.com/library/ios/documentation/UserExperience/Conceptual/MobileHIG/Art/weather_app_7_2x.png)
 
+>Whether you’re redesigning an older app or creating a new one, consider approaching the job in this way:
+
+> - First, look past the UI to the app’s core functionality and affirm its relevance.
+> - Next, use the themes of iOS to inform the design of the UI and the user experience. Add details and embellishments with care and never gratuitously.
+> - Finally, be sure to design your UI to adapt to various devices and modes so that users can enjoy your app in as many contexts as possible.
+>Throughout the process, be prepared to defy precedent, question assumptions, and let a focus on content and functionality motivate every design decision.
  
 # 1.1为iOS而设计
 ## iOS体现了以下主旨:
 
 - **依从（Deference）.** 用户界面帮助人们理解和交互内容，而非与内容冲突 。
 - **清晰（Clarity）.** 每种字号下都易读的文本，准确易懂的图标，巧妙恰当的装饰，以及积极关注功能而驱动的设计。
-- **纵深（Depth）.**  视觉上的分层和逼真的动作使iOS更有活力，同时加深了用户的愉悦感和理解程度。n
+- **纵深（Depth）.**  视觉上的分层和逼真的动作使iOS更有活力，同时加深了用户的愉悦感和理解程度。
+
+###无论你是重新设计一个现有的app，还是创造一个全新的app，考虑以下方式来完成你的目标
