@@ -93,6 +93,7 @@ Welcome to the iOS-Human-Interface-Guidelines wiki!
 > ![photo2](https://developer.apple.com/library/ios/documentation/UserExperience/Conceptual/MobileHIG/Art/weather_focus_2x.png)
 
 
+-  ** **
 > ![photo3](https://developer.apple.com/library/ios/documentation/UserExperience/Conceptual/MobileHIG/Art/restrain_visual_indicators_2x.png)
 
 
