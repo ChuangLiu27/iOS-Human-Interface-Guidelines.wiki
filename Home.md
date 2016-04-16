@@ -85,18 +85,26 @@ Welcome to the iOS-Human-Interface-Guidelines wiki!
 
  下面这些方法可以确保你的设计追随功能，并依从于用户内容。
 
- -  **充分利用整块屏幕。** *天气* 就是一个很好的范例：漂亮的全屏界面非常直观地呈现出某个地点当前天气的关键信息，而且还有
+ -  **充分利用整块屏幕。** 「天气」 就是一个很好的范例：漂亮的全屏界面非常直观地呈现出某个地点当前天气的关键信息，而且还有
 多余空间可以显示每个小时的天气数据。
-
-
-
 > ![photo2](https://developer.apple.com/library/ios/documentation/UserExperience/Conceptual/MobileHIG/Art/weather_focus_2x.png)
 
 
-  -  **重新考虑现实感的视觉表现。**  浮雕、渐变和阴影效果有时会让界面元素变得沉重，进而对内容喧宾夺主。相反，要突出内容并让界面扮演一个辅助性的角色。
+ -  **重新考虑现实感的视觉表现。**     浮雕、渐变和阴影效果有时会让界面元素变得沉重，进而对内容喧宾夺主。相反，要突出内容并让界面扮演一个辅助性的角色。
 > ![photo3](https://developer.apple.com/library/ios/documentation/UserExperience/Conceptual/MobileHIG/Art/restrain_visual_indicators_2x.png)
 
-  -  **让半透明的界面元素来按时背后的内容。**  半透明效果（如「控制中心」）可以提供情境，帮助用户看到更多可用的内容，并给人一
+ -  **让半透明的界面元素来按时背后的内容。**  半透明效果（如「控制中心」）可以提供情境，帮助用户看到更多可用的内容，并给人一
 种短暂停留的暗示。在 iOS 中，半透明元素只模糊渲染在其正背后的内容，给人一种透过宣纸的感觉，但屏幕上的其他部分并不会模糊。
 > ![photo4](https://developer.apple.com/library/ios/documentation/UserExperience/Conceptual/MobileHIG/Art/embrace_translucency_2x.png)
+
+###清晰的呈现
+
+清晰呈现是另一种在你的APP中来确保内容至上的途径。下面这些方法可以使得最重要的内容和功能都能清晰呈现并便于操作。
+
+-  **大量使用留白。**      留白会让重要内容和功能更为突出、更易于理解。同时，留白还可以传达一种安静平和的感觉，这会让 app 看上去
+更加专注和高效。
+> ![pthot4](https://developer.apple.com/library/ios/documentation/UserExperience/Conceptual/MobileHIG/Art/use_white_space_2x.png)
+
+-  **用色彩简化界面。**   使用一种主题色——例如「便签」中的黄色——来突出重点，并巧妙地暗示其交互性。同时，这会给 app 带来一致性的视觉主题。内置的 app 使用了一系列纯净的系统颜色，而每一种颜色在深色浅色两种背景中看起来都很好。
+> ![photo5](https://developer.apple.com/library/ios/documentation/UserExperience/Conceptual/MobileHIG/Art/notes_color_2x.png)
 
