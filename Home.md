@@ -79,7 +79,7 @@ Welcome to the iOS-Human-Interface-Guidelines wiki!
 
 践行以上步骤时，要时刻准备着挑战先例、质疑假设，并且让内容和功能来驱动每一次设计的决定。（*译者按：先例和假设在这里的意思都是陈旧的，文中用意是鼓励设计人员突破成规*）
 
-- 依从于内容
+###依从于内容
 
  虽然通透、美观的界面和流畅的动画效果是 iOS 体验中最为瞩目的部分，但用户的内容才是真正的核心。
 
@@ -93,11 +93,10 @@ Welcome to the iOS-Human-Interface-Guidelines wiki!
 > ![photo2](https://developer.apple.com/library/ios/documentation/UserExperience/Conceptual/MobileHIG/Art/weather_focus_2x.png)
 
 
--  **重新考虑现实感的视觉表现。**  浮雕、渐变和阴影效果有时会让界面元素变得沉重，进而对内容喧宾夺主。相反，要突出内容并让界面扮演一个辅助性的角色。
+  -  **重新考虑现实感的视觉表现。**  浮雕、渐变和阴影效果有时会让界面元素变得沉重，进而对内容喧宾夺主。相反，要突出内容并让界面扮演一个辅助性的角色。
 > ![photo3](https://developer.apple.com/library/ios/documentation/UserExperience/Conceptual/MobileHIG/Art/restrain_visual_indicators_2x.png)
 
--  **让半透明的界面元素来按时背后的内容。**  半透明效果（如「控制中心」）可以提供情境，帮助用户看到更多可用的内容，并给人一
+  -  **让半透明的界面元素来按时背后的内容。**  半透明效果（如「控制中心」）可以提供情境，帮助用户看到更多可用的内容，并给人一
 种短暂停留的暗示。在 iOS 中，半透明元素只模糊渲染在其正背后的内容，给人一种透过宣纸的感觉，但屏幕上的其他部分并不会模糊。
 > ![photo4](https://developer.apple.com/library/ios/documentation/UserExperience/Conceptual/MobileHIG/Art/embrace_translucency_2x.png)
 
--  ****
