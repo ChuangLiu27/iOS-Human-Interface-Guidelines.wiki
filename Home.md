@@ -69,6 +69,7 @@ Welcome to the iOS-Human-Interface-Guidelines wiki!
 - **依从性（Deference）.** 用户界面帮助人们理解和交互内容，而非与内容冲突 。
 - **清晰性（Clarity）.** 每种字号下都易读的文本，准确易懂的图标，巧妙恰当的装饰，以及积极关注功能而驱动的设计。
 - **纵深性（Depth）.**  视觉上的分层和逼真的动作使iOS更有活力，同时加深了用户的愉悦感和理解程度。
+
 ![photo 1](https://developer.apple.com/library/ios/documentation/UserExperience/Conceptual/MobileHIG/Art/weather_app_7_2x.png)
 
 无论你是重新设计一个现有的app，还是创造一个全新的app，考虑以下方式来完成你的目标：
@@ -77,6 +78,7 @@ Welcome to the iOS-Human-Interface-Guidelines wiki!
 - 3、最后，确保你所设计的UI可以适应各类的设备和模式，让用户能在尽可能多的平台上使用你的APP。
 
 践行以上步骤时，时刻准备着挑战先例、质疑假设，并且让内容和功能来驱动每一次设计的决定。（*译者按：先例和假设在这里的意思都是陈旧的，文中用意是鼓励设计人员突破成规*）
+
 
 
 > ![photo2](https://developer.apple.com/library/ios/documentation/UserExperience/Conceptual/MobileHIG/Art/weather_focus_2x.png)
