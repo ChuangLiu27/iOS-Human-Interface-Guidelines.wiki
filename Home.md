@@ -108,3 +108,6 @@ Welcome to the iOS-Human-Interface-Guidelines wiki!
 -  **用色彩简化界面。**   使用一种主题色——例如「便签」中的黄色——来突出重点，并巧妙地暗示其交互性。同时，这会给 app 带来一致性的视觉主题。内置的 app 使用了一系列纯净的系统颜色，而每一种颜色在深色浅色两种背景中看起来都很好。
 > ![photo5](https://developer.apple.com/library/ios/documentation/UserExperience/Conceptual/MobileHIG/Art/notes_color_2x.png)
 
+-  **使用系统字体以确保易读性**    San Francisco（iOS系统字体）与动态字体（ Dynamic Type ）协同工作，能够自动调整字间
+距和行高，使文本内容易于阅读，且在任意字号下都显示良好。无论你是使用系统字体还是自定义字体，请确保使用「动态字体」（Dynamic Type），这样在用户选择不同的字号时你的 app可以作出响应。
+>![photo6](https://developer.apple.com/library/ios/documentation/UserExperience/Conceptual/MobileHIG/Art/mail_message_fonts_2x.png)
