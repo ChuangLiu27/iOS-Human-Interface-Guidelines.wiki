@@ -111,3 +111,14 @@ Welcome to the iOS-Human-Interface-Guidelines wiki!
 -  **使用系统字体以确保易读性**    San Francisco（iOS系统字体）与动态字体（ Dynamic Type ）协同工作，能够自动调整字间
 距和行高，使文本内容易于阅读，且在任意字号下都显示良好。无论你是使用系统字体还是自定义字体，请确保使用「动态字体」（Dynamic Type），这样在用户选择不同的字号时你的 app可以作出响应。
 >![photo6](https://developer.apple.com/library/ios/documentation/UserExperience/Conceptual/MobileHIG/Art/mail_message_fonts_2x.png)
+
+
+-  **拥抱无边框按钮**      默认情况下，iOS所有的条栏按钮都没有边框。无边框按钮会在按钮的内容区域内使用情境、颜色和一个动作导向的标题来暗示其交互性。如果合适，还可以通过显示纤细的边框或者浅色背景来让按钮更加突出。
+>![photo7](https://developer.apple.com/library/ios/documentation/UserExperience/Conceptual/MobileHIG/Art/contact_card_2x.png)
+
+
+###纵深地传达
+
+iOS会在不同的分层界面（layers）上显示内容，这些包含层次和位置的分层界面能帮助用户理解界面对象之间的关系。
+
+-  ****
