@@ -2,6 +2,7 @@ Welcome to the iOS-Human-Interface-Guidelines wiki!
 * 我的翻译方式是直接翻译原文，在相应的位置插上图片，有需要的同学可以点击下面的链接，阅读该篇文档的英文版
 
 （https://developer.apple.com/library/ios/documentation/UserExperience/Conceptual/MobileHIG/index.html#//apple_ref/doc/uid/TP40006556-CH66-SW1).
+ 最新中文链接（http://idup.club/ios_human_interface_guidelines）
 
 全文一共分为六个部分
 - 1. UI Design Basics(用户界面设计基础)
